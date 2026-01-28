@@ -1,0 +1,98 @@
+
+import { Product, User } from './types';
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    id: '1',
+    name: '海盐羊角面包',
+    nameEn: 'Sea Salt Croissant',
+    price: 18.00,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA-36pG_CL1-0WU3JWRVCNnpDUHMQn--Tv3WdT52wPErYfLC-0OKDoqNB-tUGNBcfm7GsKN10VU0Rci2vW23fWBpZYgGOpzzI2lqYW4192jqU-gCL0QVlJxCb913ihji9Pkk-3oDgpTOynqGnqx70GtdN-KmtdncwB9BULC5XtuOaLzKy-BsQvN0XMSNqquuSPMFspKnaAuiCx1xKrNvFk5hLJoR29vVhWIgqz37N6LEzXCmjgOJNLZfU4LszDWe0CjIv9HXkEZWVM',
+    description: '精选法国进口海盐，外酥里嫩，奶香浓郁，回味无穷。',
+    poeticDescription: '层层酥脆，裹挟着法国发酵黄油的醇厚奶香，尾韵带出一抹海盐的清冷清甜。',
+    category: '经典吐司',
+    calories: 240,
+    carbs: 28,
+    protein: 5.2,
+    fat: 12,
+    reviewsCount: 128,
+    rating: 5,
+  },
+  {
+    id: '2',
+    name: '招牌酸面团面包',
+    nameEn: 'Sourdough Loaf',
+    price: 45.00,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCaAy6spsqbaaTnaTsNqXLJbxQRqpEyEZdQSRUzAgWHDWgdfQCIZN-BnFTD7M6j7-gjW9MstjdoNEQLqInFAG8vnujjtZCd4arwS7dA6ZvjwhRXRsAZpi7oTmYBsIoKTA6ilepgT2wpgeuV9Vj864QgJJ1o1Hyzl0_B5WSzqTzI3crN24yhULkV-I0Yjg5rQhMNcHoC6x_WjeRaPcK8RzWlR9r9PlaaHRkKt4faAsqVg8KRKgYCeCFaZ7sidAEHmFL3QS74smNlVmg',
+    description: '自然发酵，外皮松脆，内部柔韧带微酸。',
+    category: '硬欧',
+    calories: 320,
+    carbs: 65,
+    protein: 10,
+    fat: 2,
+    reviewsCount: 85,
+    rating: 4.8,
+  },
+  {
+    id: '3',
+    name: '全麦核桃吐司',
+    nameEn: 'Walnut Whole Wheat',
+    price: 28.00,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCzzdNSp1jJoA8-HT_J3vfyxorTkV-eEGcGQheVfhjm5T52_TuWpaehwMztPRn35KMhvBEYSW5yqf2MmvXcZCUT9_R0Qtu86ei5sOgtcsnL-JgHS9L_uRbvSU8YaOfuKDMK0iNvOgPw8K_4k9OP8vLAxbBTlPqSe5T_T4He81prNupTBi2l1xtZJtWoR0Jw84pAUe3DgdXNmExOU0loP2IZ4I-RNuuzQBOKcytytvyn1Ko-1uX4xugZSRGhIpBPaw9dGzNyPp-MyT4',
+    description: '优质全麦粉，搭配大颗加州核桃，营养健康的首选。',
+    category: '吐司',
+    calories: 280,
+    carbs: 45,
+    protein: 8,
+    fat: 6,
+    reviewsCount: 56,
+    rating: 4.5,
+  },
+  {
+    id: '4',
+    name: '草莓奶油蛋糕',
+    nameEn: 'Strawberry Cake',
+    price: 35.00,
+    originalPrice: 42.00,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC29s6j-qJVlF7ofb7_SDAcRL7b4-iz39TVDgS5CRrY3dVYQLBD8nrPJ39hdBgZnmV7AkL9dJFjUxEFeJsY3ZL2X1y6cFAQmScEJNzMyzYz1CkPZG2vlLtNOjzvxXi6vflYBRatWuudzL_JgBN75GnQNNI9WmOTl_NDhLZpKHUGYW2HbC8eUU8okkzjN4FQdY_N-ZlpJ7MHd_6HdVxH_t14W_iv9GFo5DMhfzpZxLR9JQKV7B0yIUx9gatH72xhFgZOFtLg_zn91gM',
+    description: '新鲜采摘草莓，轻盈动物奶油，细腻绵软。',
+    category: '点心',
+    calories: 450,
+    carbs: 55,
+    protein: 4,
+    fat: 22,
+    reviewsCount: 230,
+    rating: 5,
+  },
+  {
+    id: '5',
+    name: '熔岩黑巧马芬',
+    nameEn: 'Lava Chocolate Muffin',
+    price: 18.00,
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuACNWCcTu3JC5e7WyxJe7b_Dq4OEyLJd764y2csvxLWKIfWOXjQiHxdVBMnKLxUlnz363uZwOL3LJX7gH3nNgPjAXYna_js4PVK9S1ZKg34Hi_5BjO-MDkF-X4rSSsdBu6REqW4oQIId6DyTuZIBwgEF5TQKwiO1IuDGoFOkIt5p5rNdUs2THYofKb3K8tSrtlGsslTEfWXSOWnpT6POYQRtzkjTSfLk5gKC6x-PROBOfdxqwJAXtnpIgQBe9FRxGGuRDFfpc3zJtM',
+    description: '70%黑巧克力芯，加热后口感极佳，浓醇丝滑。',
+    category: '精致甜品',
+    calories: 380,
+    carbs: 40,
+    protein: 5,
+    fat: 18,
+    reviewsCount: 145,
+    rating: 4.7,
+  }
+];
+
+export const MOCK_USER: User = {
+  name: '烘焙爱好者',
+  rank: '黄金会员',
+  points: 1250,
+  avatar: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDC9oywoGRJvL6dbgbkwbrFHVi84hxFUrbJX4uJTWS_R6lTvhLhQq4IOJZ1nIcTQoFhaZz2LoyZ8e3YdtlsKd8yaZAlOhN3VuFZBA-XFBwGc4ohiKqKUJdtdJTXCIybocBAafO_8dDbGWiOVimh4dM7sX6DC5q6wje15_tqGarv7BwyqNqvFCtsd8oN4jOerUQ1beUX2lwp5JO4x6iC7FrwUX8VC2jN9BcHLE8QZ4dqXGmzCpypQwV6SJLLMmOCiE3avjEkPHj3J6Q'
+};
+
+export const CATEGORIES = [
+  { id: 'all', name: '热销榜单', icon: 'bakery_dining' },
+  { id: 'hard', name: '硬欧', icon: 'bakery_dining' },
+  { id: 'soft', name: '软欧', icon: 'breakfast_dining' },
+  { id: 'toast', name: '吐司', icon: 'toast' },
+  { id: 'snack', name: '点心', icon: 'cookie' },
+  { id: 'drink', name: '醇香饮品', icon: 'coffee' },
+];

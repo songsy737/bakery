@@ -1,0 +1,10 @@
+
+{
+  "name": "BakeMoment - 焙刻美好",
+  "description": "A premium bakery application featuring fresh breads, pastries, and a personalized AI bread sommelier.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
